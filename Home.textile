@@ -1,0 +1,24 @@
+<html>
+<body>
+<center>Hola Mundo</center>
+<br>
+<br>
+<hr>
+
+
+Listas no ordenadas ... 
+<ul>
+<li type="disk">ejemplo 1</li>
+<li type="circle">ejemplo 2</li>
+<li type="square">ejemplo 3</li>
+</ul>
+
+Listas ordenadas ...
+<ol>
+<li value="7">ejemplo 1</li>
+<li>ejemplo 2</li>
+<li>ejemplo 3</li>
+</ol>
+</body>
+</html>
+
